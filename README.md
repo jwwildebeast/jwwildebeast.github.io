@@ -12,7 +12,7 @@
   <a href="https://jwwildebeast.github.io/cv/"><img src="https://img.shields.io/badge/CV-Resume-0f172a?style=for-the-badge" alt="CV" /></a>
   <a href="https://jwwildebeast.github.io/publications/"><img src="https://img.shields.io/badge/Publications-Papers-38bdf8?style=for-the-badge" alt="Publications" /></a>
   <a href="https://jwwildebeast.github.io/talks/"><img src="https://img.shields.io/badge/Talks-Demos-7dd3fc?style=for-the-badge" alt="Talks" /></a>
-  <a href="https://scholar.google.com/citations?user=PS_CX0AAAAAJ"><img src="https://img.shields.io/badge/Scholar-Google-4285F4?style=for-the-badge&logo=googlescholar" alt="Google Scholar" /></a>
+  <a href="https://scholar.google.com/citations?user=W-O8JvgAAAAJ&hl=en&authuser=1"><img src="https://img.shields.io/badge/Scholar-Google-4285F4?style=for-the-badge&logo=googlescholar" alt="Google Scholar" /></a>
   <a href="https://orcid.org/0009-0005-8169-209X"><img src="https://img.shields.io/badge/ORCID-0009--0005--8169--209X-A6CE39?style=for-the-badge&logo=orcid" alt="ORCID" /></a>
 </div>
 
